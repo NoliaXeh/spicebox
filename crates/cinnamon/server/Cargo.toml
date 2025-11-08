@@ -1,0 +1,11 @@
+[package]
+name = "spicebox-cinnamon-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = { workspace = true }
+tokio = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+prometheus = { workspace = true }

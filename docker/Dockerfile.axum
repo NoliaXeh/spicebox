@@ -1,0 +1,8 @@
+FROM rust:1-slim as build
+WORKDIR /app
+COPY . .
+RUN cargo build --release -p spicebox-cinnamon-server
+FROM debian:stable-slim
+COPY --from=build /app/target/release/spicebox-cinnamon-server /usr/local/bin/cinnamon
+EXPOSE 8080
+ENTRYPOINT ["cinnamon"]

@@ -1,0 +1,7 @@
+[package]
+name = "spicebox-pepper"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+spicebox-pepper-core = { path = "core" }

@@ -1,0 +1,14 @@
+[package]
+name = "spicebox-salt-ffi"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+spicebox-salt-core = { path = "../core" }
+anyhow = { workspace = true }
+
+[build-dependencies]
+cbindgen = "0.26"

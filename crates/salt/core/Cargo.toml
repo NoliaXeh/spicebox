@@ -1,0 +1,9 @@
+[package]
+name = "spicebox-salt-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bytes = { workspace = true }
+anyhow = { workspace = true }
+tokio = { workspace = true }

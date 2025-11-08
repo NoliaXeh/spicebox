@@ -1,0 +1,7 @@
+[package]
+name = "spicebox-thym"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+spicebox-thym-core = { path = "core" }

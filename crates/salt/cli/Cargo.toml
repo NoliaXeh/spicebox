@@ -1,0 +1,8 @@
+[package]
+name = "spicebox-salt-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+spicebox-salt-core = { path = "../core" }
+anyhow = { workspace = true }

@@ -1,0 +1,68 @@
+# --- Rust build artifacts ---
+/target
+**/target
+*.rlib
+*.rmeta
+
+# --- Cargo & tool state ---
+Cargo.lock
+
+# --- IDE / Editor / Dev environment ---
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# --- Node / Front (SUGAR if web UI emerges) ---
+node_modules/
+dist/
+build/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# --- Python bindings / wheels ---
+*.pyc
+__pycache__/
+bindings/python/.venv/
+bindings/python/build/
+bindings/python/dist/
+
+# --- CMake / C++ bindings ---
+bindings/c/build/
+bindings/cmake-build-*/
+
+# --- Zig ---
+bindings/zig/zig-out/
+bindings/zig/.zig-cache/
+
+# --- Go ---
+bindings/go/bin/
+bindings/go/pkg/
+*.exe
+
+# --- C# / .NET ---
+bindings/csharp/**/bin/
+bindings/csharp/**/obj/
+
+# --- Generated FFI headers ---
+crates/salt/ffi/include/salt.h
+*.h.gch
+
+# --- Logs & Debug dumps ---
+*.log
+*.trace
+*.tmp
+
+# --- OS-specific ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Containers ---
+*.tar
+*.oci
+
+# --- Test artifacts ---
+coverage/
+lcov.info

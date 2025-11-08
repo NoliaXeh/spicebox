@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+cinnamon:
+build:
+context: ..
+dockerfile: docker/Dockerfile.axum
+environment:
+- RUST_LOG=info
+command: ["cinnamon"]
+ports: ["8080:8080"]
